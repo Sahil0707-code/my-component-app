@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  margin: 15px 0;
+}
+
+
+ul {
+  list-style: none;   /* dots remove */
+  padding-left: 0;    /* left space remove */
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+nav ul li {
+  cursor: pointer;
+  color: #555;
+  font-size: 18px;
+}
+
+nav ul li:hover {
+  color: blue;
+}
